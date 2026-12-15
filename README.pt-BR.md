@@ -45,6 +45,7 @@ Feitas para tesourarias de bancos, corretoras, administradores fiduciários e ge
 | [opendata-calendars](https://github.com/guilhermegor/opendata-calendars) | Calendários de feriados buscados direto de quem os publica (B3, ANBIMA, FEBRABAN, NASDAQ, feriados federais dos EUA), com cache e proveniência |
 | [opendata-rfb](https://github.com/guilhermegor/opendata-rfb) | Dados públicos da Receita Federal |
 | **Layouts** | |
+| [layouts-anbima](https://github.com/guilhermegor/layouts-anbima) | Lê o arquivo de posição da ANBIMA (XML 4.01 e 5.0) para um modelo único de posições, sem I/O |
 | [layouts-cvm](https://github.com/guilhermegor/layouts-cvm) | Montar e validar os arquivos de fundos enviados à CVM |
 | **Pure** | |
 | [purecalendars](https://github.com/guilhermegor/purecalendars) | Calendários de dias úteis do Brasil e dos EUA, calculados offline. A busca de feriados na web fica no `opendata-calendars` |
@@ -70,7 +71,7 @@ Feitas para tesourarias de bancos, corretoras, administradores fiduciários e ge
 ### Layouts
 
 - **Enviados a reguladores e ao fisco:** layouts-bcb · layouts-nfse
-- **Padrões de mercado entre instituições:** layouts-anbima · layouts-febraban
+- **Padrões de mercado entre instituições:** layouts-febraban
 
 ### Pure
 
