@@ -45,6 +45,7 @@ Built for bank treasuries, brokers, fund administrators and asset managers: pric
 | [opendata-calendars](https://github.com/guilhermegor/opendata-calendars) | Holiday calendars fetched from their publishers (B3, ANBIMA, FEBRABAN, NASDAQ, US federal), with cache and provenance |
 | [opendata-rfb](https://github.com/guilhermegor/opendata-rfb) | Receita Federal public data |
 | **Layouts** | |
+| [layouts-anbima](https://github.com/guilhermegor/layouts-anbima) | Read ANBIMA position files (XML 4.01 and 5.0) into a single positions model, with no I/O |
 | [layouts-cvm](https://github.com/guilhermegor/layouts-cvm) | Build and validate the fund files sent to the CVM |
 | **Pure** | |
 | [purecalendars](https://github.com/guilhermegor/purecalendars) | Business-day calendars for Brazil and the US, computed offline. Fetching holidays from the web lives in `opendata-calendars` |
@@ -70,7 +71,7 @@ Built for bank treasuries, brokers, fund administrators and asset managers: pric
 ### Layouts
 
 - **Filed with regulators and tax authorities:** layouts-bcb · layouts-nfse
-- **Market standards between institutions:** layouts-anbima · layouts-febraban
+- **Market standards between institutions:** layouts-febraban
 
 ### Pure
 
