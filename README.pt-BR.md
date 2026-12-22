@@ -99,7 +99,7 @@ Feitas para tesourarias de bancos, corretoras, administradores fiduciários e ge
 
 ### Ferramentas de engenharia
 
-determinism · publishprobe
+- **Checagens de release:** determinism · publishprobe
 
 ## Stack
 
