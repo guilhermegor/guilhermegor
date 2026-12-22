@@ -99,7 +99,7 @@ Built for bank treasuries, brokers, fund administrators and asset managers: pric
 
 ### Engineering tooling
 
-determinism · publishprobe
+- **Release checks:** determinism · publishprobe
 
 ## Stack
 
