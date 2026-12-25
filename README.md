@@ -91,6 +91,7 @@ Built for bank treasuries, brokers, fund administrators and asset managers: pric
 
 - **Market infrastructure:** integrations-b3
 - **Tax authorities:** integrations-nfse
+- **Regulators:** integrations-cvm
 - **Workflow tools:** integrations-pipefy · integrations-typeform
 
 ### Hubs
