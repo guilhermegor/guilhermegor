@@ -91,6 +91,7 @@ Feitas para tesourarias de bancos, corretoras, administradores fiduciários e ge
 
 - **Infraestrutura de mercado:** integrations-b3
 - **Fisco:** integrations-nfse
+- **Reguladores:** integrations-cvm
 - **Ferramentas de fluxo de trabalho:** integrations-pipefy · integrations-typeform
 
 ### Hubs
