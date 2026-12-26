@@ -53,6 +53,8 @@ Feitas para tesourarias de bancos, corretoras, administradores fiduciários e ge
 | [purepii-br](https://github.com/guilhermegor/purepii-br) | Validar, aplicar e remover a máscara de documentos brasileiros (CPF, CNPJ, RG, CNH e outros). |
 | [pure-schema-regimes](https://github.com/guilhermegor/pure-schema-regimes) | Adaptadores de schema para séries cujas colunas mudam no meio do caminho |
 | [puremaths](https://github.com/guilhermegor/puremaths) | Matemática numérica em Python legível, sobre arrays do NumPy e sem SciPy. Disponível: funções especiais, derivadas numéricas e estatística descritiva. Em breve: álgebra linear, interpolação e busca de raízes, probabilidade, regressão e inferência estatística (testes de hipótese) |
+| **Integrations** | |
+| [integrations-b3](https://github.com/guilhermegor/integrations-b3) | Simulador de margem da B3 (CORE) e leitores dos arquivos IMBARQ014 (margem e garantias) e Risco de Capital do Fundo (RCF) do iMercado. Em breve: download do RCF e LINE 5.0 |
 | **Ferramentas de engenharia** | |
 | [blueprintx](https://github.com/guilhermegor/blueprintx) | O scaffolding por trás de cada repositório daqui |
 | [timeglass](https://github.com/guilhermegor/timeglass) | Uso e cobrança de assinaturas de IA entre fornecedores |
@@ -89,7 +91,6 @@ Feitas para tesourarias de bancos, corretoras, administradores fiduciários e ge
 
 ### Integrations
 
-- **Infraestrutura de mercado:** integrations-b3
 - **Fisco:** integrations-nfse
 - **Reguladores:** integrations-cvm
 - **Ferramentas de fluxo de trabalho:** integrations-pipefy · integrations-typeform

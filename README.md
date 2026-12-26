@@ -53,6 +53,8 @@ Built for bank treasuries, brokers, fund administrators and asset managers: pric
 | [purepii-br](https://github.com/guilhermegor/purepii-br) | Validate, mask and unmask Brazilian document numbers (CPF, CNPJ, RG, CNH and more). |
 | [pure-schema-regimes](https://github.com/guilhermegor/pure-schema-regimes) | Schema adapters for series whose columns change mid-series |
 | [puremaths](https://github.com/guilhermegor/puremaths) | Numerical mathematics in readable Python on NumPy arrays, without SciPy. Available: special functions, numerical derivatives and descriptive statistics. Coming: linear algebra, interpolation and root finding, probability, regression and statistical inference (hypothesis tests) |
+| **Integrations** | |
+| [integrations-b3](https://github.com/guilhermegor/integrations-b3) | B3's margin simulator (CORE), and readers for the IMBARQ014 (margin and collateral) and fund capital risk (RCF) files of iMercado. Coming: RCF download and LINE 5.0 |
 | **Engineering tooling** | |
 | [blueprintx](https://github.com/guilhermegor/blueprintx) | Project scaffolding behind every repo here |
 | [timeglass](https://github.com/guilhermegor/timeglass) | AI subscription usage and billing across vendors |
@@ -89,7 +91,6 @@ Built for bank treasuries, brokers, fund administrators and asset managers: pric
 
 ### Integrations
 
-- **Market infrastructure:** integrations-b3
 - **Tax authorities:** integrations-nfse
 - **Regulators:** integrations-cvm
 - **Workflow tools:** integrations-pipefy · integrations-typeform
