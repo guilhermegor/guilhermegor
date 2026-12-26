@@ -80,7 +80,7 @@ Feitas para tesourarias de bancos, corretoras, administradores fiduciários e ge
 ### Pure
 
 - **Matemática e dados:** puredsa · puretidy
-- **Precificação e risco:** purepricing · purepricing-br · purerisk
+- **Precificação e risco:** purepricing · purepricing-br · purerisk · purecore-b3
 - **Atribuição de performance:** pureattribution
 - **Crédito estruturado (FIDCs):** purefidc-br
 - **Custos e tributos:** purefees · puretaxes-br
