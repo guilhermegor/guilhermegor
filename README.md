@@ -80,7 +80,7 @@ Built for bank treasuries, brokers, fund administrators and asset managers: pric
 ### Pure
 
 - **Mathematics & data:** puredsa · puretidy
-- **Pricing & risk:** purepricing · purepricing-br · purerisk
+- **Pricing & risk:** purepricing · purepricing-br · purerisk · purecore-b3
 - **Performance attribution:** pureattribution
 - **Structured credit (FIDCs):** purefidc-br
 - **Fees & taxes:** purefees · puretaxes-br
