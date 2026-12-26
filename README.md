@@ -54,7 +54,7 @@ Built for bank treasuries, brokers, fund administrators and asset managers: pric
 | [pure-schema-regimes](https://github.com/guilhermegor/pure-schema-regimes) | Schema adapters for series whose columns change mid-series |
 | [puremaths](https://github.com/guilhermegor/puremaths) | Numerical mathematics in readable Python on NumPy arrays, without SciPy. Available: special functions, numerical derivatives and descriptive statistics. Coming: linear algebra, interpolation and root finding, probability, regression and statistical inference (hypothesis tests) |
 | **Integrations** | |
-| [integrations-b3](https://github.com/guilhermegor/integrations-b3) | B3's margin simulator (CORE), and readers for the IMBARQ014 (margin and collateral) and fund capital risk (RCF) files of iMercado. Coming: RCF download and LINE 5.0 |
+| [integrations-b3](https://github.com/guilhermegor/integrations-b3) | B3's margin simulator (CORE), the LINE 5.0 pre-trade risk API, and iMercado: download of the fund capital risk report (RCF) and readers for it and for the IMBARQ014 (margin and collateral) |
 | **Engineering tooling** | |
 | [blueprintx](https://github.com/guilhermegor/blueprintx) | Project scaffolding behind every repo here |
 | [timeglass](https://github.com/guilhermegor/timeglass) | AI subscription usage and billing across vendors |
