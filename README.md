@@ -52,7 +52,7 @@ Built for bank treasuries, brokers, fund administrators and asset managers: pric
 | [purecalendars](https://github.com/guilhermegor/purecalendars) | Business-day calendars for Brazil and the US, computed offline. Fetching holidays from the web lives in `opendata-calendars` |
 | [purepii-br](https://github.com/guilhermegor/purepii-br) | Validate, mask and unmask Brazilian document numbers (CPF, CNPJ, RG, CNH and more). |
 | [pure-schema-regimes](https://github.com/guilhermegor/pure-schema-regimes) | Schema adapters for series whose columns change mid-series |
-| [puremaths](https://github.com/guilhermegor/puremaths) | Mathematics and statistics written by hand on NumPy arrays: special functions, numerical derivatives, descriptive statistics and a base for probability distributions |
+| [puremaths](https://github.com/guilhermegor/puremaths) | Numerical mathematics in readable Python on NumPy arrays, without SciPy. Available: special functions, numerical derivatives and descriptive statistics. Coming: linear algebra, interpolation and root finding, probability, regression and statistical inference (hypothesis tests) |
 | **Engineering tooling** | |
 | [blueprintx](https://github.com/guilhermegor/blueprintx) | Project scaffolding behind every repo here |
 | [timeglass](https://github.com/guilhermegor/timeglass) | AI subscription usage and billing across vendors |

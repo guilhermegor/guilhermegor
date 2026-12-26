@@ -52,7 +52,7 @@ Feitas para tesourarias de bancos, corretoras, administradores fiduciários e ge
 | [purecalendars](https://github.com/guilhermegor/purecalendars) | Calendários de dias úteis do Brasil e dos EUA, calculados offline. A busca de feriados na web fica no `opendata-calendars` |
 | [purepii-br](https://github.com/guilhermegor/purepii-br) | Validar, aplicar e remover a máscara de documentos brasileiros (CPF, CNPJ, RG, CNH e outros). |
 | [pure-schema-regimes](https://github.com/guilhermegor/pure-schema-regimes) | Adaptadores de schema para séries cujas colunas mudam no meio do caminho |
-| [puremaths](https://github.com/guilhermegor/puremaths) | Matemática e estatística escritas à mão sobre arrays do NumPy: funções especiais, derivadas numéricas, estatística descritiva e a base para distribuições de probabilidade |
+| [puremaths](https://github.com/guilhermegor/puremaths) | Matemática numérica em Python legível, sobre arrays do NumPy e sem SciPy. Disponível: funções especiais, derivadas numéricas e estatística descritiva. Em breve: álgebra linear, interpolação e busca de raízes, probabilidade, regressão e inferência estatística (testes de hipótese) |
 | **Ferramentas de engenharia** | |
 | [blueprintx](https://github.com/guilhermegor/blueprintx) | O scaffolding por trás de cada repositório daqui |
 | [timeglass](https://github.com/guilhermegor/timeglass) | Uso e cobrança de assinaturas de IA entre fornecedores |
