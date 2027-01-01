@@ -53,8 +53,9 @@ Feitas para tesourarias de bancos, corretoras, administradores fiduciários e ge
 | [purepii-br](https://github.com/guilhermegor/purepii-br) | Validar, aplicar e remover a máscara de documentos brasileiros (CPF, CNPJ, RG, CNH e outros). |
 | [pure-schema-regimes](https://github.com/guilhermegor/pure-schema-regimes) | Adaptadores de schema para séries cujas colunas mudam no meio do caminho |
 | [puremaths](https://github.com/guilhermegor/puremaths) | Matemática numérica em Python legível, sobre arrays do NumPy e sem SciPy. Disponível: funções especiais, derivadas numéricas e estatística descritiva. Em breve: álgebra linear, interpolação e busca de raízes, probabilidade, regressão e inferência estatística (testes de hipótese) |
+| [purecore-b3](https://github.com/guilhermegor/purecore-b3) | CORE, o método de margem da B3, calculado localmente: futuros, opções, ações e empréstimo de ativos (CORE0), operações ainda não alocadas (CORE1) e os clientes que mais perdem (CORE2). Independente, não oficial e comparado com a B3 só em parte |
 | **Integrations** | |
-| [integrations-b3](https://github.com/guilhermegor/integrations-b3) | Simulador de margem da B3 (CORE), a API de risco pré-negociação LINE 5.0 e o iMercado: download do Risco de Capital do Fundo (RCF) e leitores dele e do IMBARQ014 (margem e garantias) |
+| [integrations-b3](https://github.com/guilhermegor/integrations-b3) | Simulador de margem da B3 (CORE), a API do simulador de Risco de Capital do Fundo (RCF), a API de risco pré-negociação LINE 5.0 e o iMercado: download do relatório de RCF e leitores dele e do IMBARQ014 (margem e garantias) |
 | **Ferramentas de engenharia** | |
 | [blueprintx](https://github.com/guilhermegor/blueprintx) | O scaffolding por trás de cada repositório daqui |
 | [timeglass](https://github.com/guilhermegor/timeglass) | Uso e cobrança de assinaturas de IA entre fornecedores |
@@ -80,7 +81,7 @@ Feitas para tesourarias de bancos, corretoras, administradores fiduciários e ge
 ### Pure
 
 - **Matemática e dados:** puredsa · puretidy
-- **Precificação e risco:** purepricing · purepricing-br · purerisk · purecore-b3
+- **Precificação e risco:** purepricing · purepricing-br · purerisk
 - **Atribuição de performance:** pureattribution
 - **Crédito estruturado (FIDCs):** purefidc-br
 - **Custos e tributos:** purefees · puretaxes-br

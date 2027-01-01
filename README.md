@@ -53,8 +53,9 @@ Built for bank treasuries, brokers, fund administrators and asset managers: pric
 | [purepii-br](https://github.com/guilhermegor/purepii-br) | Validate, mask and unmask Brazilian document numbers (CPF, CNPJ, RG, CNH and more). |
 | [pure-schema-regimes](https://github.com/guilhermegor/pure-schema-regimes) | Schema adapters for series whose columns change mid-series |
 | [puremaths](https://github.com/guilhermegor/puremaths) | Numerical mathematics in readable Python on NumPy arrays, without SciPy. Available: special functions, numerical derivatives and descriptive statistics. Coming: linear algebra, interpolation and root finding, probability, regression and statistical inference (hypothesis tests) |
+| [purecore-b3](https://github.com/guilhermegor/purecore-b3) | CORE, B3's margin method, calculated locally: futures, options, stocks and securities lending (CORE0), trades not allocated yet (CORE1) and the customers that lose most (CORE2). Independent, not official, and compared with B3 only in part |
 | **Integrations** | |
-| [integrations-b3](https://github.com/guilhermegor/integrations-b3) | B3's margin simulator (CORE), the LINE 5.0 pre-trade risk API, and iMercado: download of the fund capital risk report (RCF) and readers for it and for the IMBARQ014 (margin and collateral) |
+| [integrations-b3](https://github.com/guilhermegor/integrations-b3) | B3's margin simulator (CORE), the fund capital risk (RCF) simulator API, the LINE 5.0 pre-trade risk API, and iMercado: download of the fund capital risk report (RCF) and readers for it and for the IMBARQ014 (margin and collateral) |
 | **Engineering tooling** | |
 | [blueprintx](https://github.com/guilhermegor/blueprintx) | Project scaffolding behind every repo here |
 | [timeglass](https://github.com/guilhermegor/timeglass) | AI subscription usage and billing across vendors |
@@ -80,7 +81,7 @@ Built for bank treasuries, brokers, fund administrators and asset managers: pric
 ### Pure
 
 - **Mathematics & data:** puredsa · puretidy
-- **Pricing & risk:** purepricing · purepricing-br · purerisk · purecore-b3
+- **Pricing & risk:** purepricing · purepricing-br · purerisk
 - **Performance attribution:** pureattribution
 - **Structured credit (FIDCs):** purefidc-br
 - **Fees & taxes:** purefees · puretaxes-br
